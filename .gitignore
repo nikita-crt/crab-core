@@ -1,0 +1,7 @@
+out/
+build/
+*.o
+*.a
+node_modules/
+.wrangler/
+compile_commands.json
